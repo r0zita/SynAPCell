@@ -1,3 +1,9 @@
+# SynAPCell: Modeling the Presynaptic Neuromuscular Junction
+
+**Citation:** Barmada, R., & Laghaei, R. "SynAPCell: Modeling the Presynaptic Neuromuscular Junction." ACM PEARC26.
+https://doi.org/10.1145/3785462.3815812
+> *Note: SynAPCell is an open-source academic research tool for multi-scale computational modeling (MCell4/NEURON).
+
 # SynAPCell_V1
 
 SynAPCell is a Python framework for coupling NEURON electrophysiology with MCell4 reaction–diffusion simulations to model nerve terminal function for the mouse neuromuscular junction (NMJ).
