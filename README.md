@@ -2,16 +2,7 @@
 
 **Citation:** Barmada, R., & Laghaei, R. "SynAPCell: Modeling the Presynaptic Neuromuscular Junction." ACM PEARC26.
 https://doi.org/10.1145/3785462.3815812
-> **Note:** The software referred to in this repository as SynAPCell
-is an open-source academic research tool for multiscale
-computational modeling (MCell4/NEURON), developed at Carnegie
-Mellon University in Pittsburgh, PA, through its Pittsburgh
-Supercomputing Center (PSC).
-
-Support for the development of this software was provided by
-the National Science Foundation (NSF) under award IIS-2011648
-and the National Institutes of Health (NIH) under award
-R01AG083078.
+> **Note:** The software referred to in this repository as SynAPCell is an open-source academic research tool for multiscale computational modeling (MCell4/NEURON), developed at Carnegie Mellon University in Pittsburgh, PA, through its Pittsburgh Supercomputing Center (PSC). Support for the development of this software was provided by the National Science Foundation (NSF) under award IIS-2011648 and the National Institutes of Health (NIH) under award R01AG083078.
 
 # SynAPCell_V1
 
