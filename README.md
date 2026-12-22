@@ -189,11 +189,9 @@ DOI: https://doi.org/10.1016/j.bpj.2013.05.023
 
 ### Voltage-Dependent VGCC Gating Rates
 
-VGCCs are modeled using a four-state kinetic scheme (three closed states and one open state), driven by a time-dependent membrane voltage waveform \( V_m(t) \).
+VGCCs are modeled using a five-state kinetic scheme (three closed states and one open state), driven by a time-dependent membrane voltage waveform \( V_m(t) \).
 
 The voltage-dependent transition rates are given by:
-
-### Voltage-Dependent VGCC Gating Rates
 
 alpha(Vm) = 0.06 * exp((Vm + 24) / 14.5)
 
